@@ -1,0 +1,13 @@
+{
+  "name": "marketer",
+  "description": "WooEnterprise Ecommerce Marketer Skills: design reference, sale landing pages and lead capture kiosks for WooCommerce stores on WordPress.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Scott Massey",
+    "email": "scott.massey@automattic.com"
+  },
+  "homepage": "https://github.com/sukottokun/wooenterprise-ecommerce-marketer-skills",
+  "repository": "https://github.com/sukottokun/wooenterprise-ecommerce-marketer-skills",
+  "license": "UNLICENSED",
+  "keywords": ["woocommerce", "wordpress", "marketing", "wooenterprise", "landing-page", "lead-capture"]
+}

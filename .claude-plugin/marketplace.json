@@ -1,0 +1,19 @@
+{
+  "name": "wooenterprise-ecommerce-marketer-skills",
+  "owner": {
+    "name": "Scott Massey",
+    "email": "scott.massey@automattic.com"
+  },
+  "description": "Claude skills for marketers running WooCommerce on WordPress.",
+  "plugins": [
+    {
+      "name": "marketer",
+      "source": "./",
+      "description": "Design reference, sale landing pages and lead capture kiosks for WooCommerce stores.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Scott Massey"
+      }
+    }
+  ]
+}
